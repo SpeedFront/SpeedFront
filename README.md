@@ -45,7 +45,8 @@ Currently focused on Software Architecture, Clean Code, and high-performance web
 - Design Patterns
 - REST APIs
 - Docker
-- PostgreSQL
+- MySQL
+- MongoDB
 
 ---
 
